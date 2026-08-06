@@ -1,21 +1,19 @@
 <div align="center">
 
-# Hi 👋, I'm Prince Kumar Gupta
+# 👋 Hi, I'm Prince Kumar Gupta
 
 ### 🚀 Full Stack Developer • AI Engineer • UI/UX Designer
 
+Building AI-powered products, scalable web applications, and intelligent automation systems.
+
 <p>
-Building intelligent web applications, AI-powered products, and scalable digital experiences.
+<a href="https://www.linkedin.com/in/prince-kumar-330124341/">LinkedIn</a> •
+<a href="mailto:kumarguptaprince93@gmail.com">Email</a>
 </p>
 
 <p>
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+Engineer;React+%7C+Next.js+%7C+TypeScript;Building+AI+Powered+Products;Open+Source+Enthusiast" />
-</p>
-
-<p>
-<a href="https://github.com/Prince8v4">
-<img src="https://komarev.com/ghpvc/?username=Prince8v4&label=Profile%20Views&color=0ea5e9&style=for-the-badge"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=Prince8v4&style=for-the-badge&color=0ea5e9"/>
+<img src="https://img.shields.io/github/followers/Prince8v4?style=for-the-badge"/>
 </p>
 
 </div>
@@ -24,194 +22,130 @@ Building intelligent web applications, AI-powered products, and scalable digital
 
 # 💫 About Me
 
-I'm a passionate **Full Stack Developer** who enjoys building modern web applications, AI-powered systems, and scalable software solutions.
+I'm a passionate **Full Stack Developer** focused on building modern software powered by Artificial Intelligence.
 
-I believe great software is created by combining clean code, thoughtful design, and real-world problem solving.
+I enjoy creating products that combine clean architecture, intuitive UI/UX, and scalable backend systems.
 
-Currently I'm working on:
+Currently exploring:
 
-- 🤖 AI Agents & Automation
-- 🎓 LearnAIOnDemand (AI LMS)
-- 💼 HackIndia Platform
-- 🏥 Healthcare LMS
-- 🌐 Modern SaaS Products
-- 🎨 UI/UX Design Systems
-
----
-
-# 🚀 What I Do
-
-✔ Full Stack Web Development
-
-✔ AI Powered Applications
-
-✔ Workflow Automation
-
-✔ REST API Development
-
-✔ Dashboard Development
-
-✔ UI/UX Design
-
-✔ Responsive Web Applications
-
-✔ SaaS Products
-
-✔ Admin Panels
-
-✔ Learning Management Systems
+- 🤖 AI Agents
+- 🧠 Large Language Models (LLMs)
+- ⚡ Workflow Automation
+- ☁️ Cloud Technologies
+- 🚀 SaaS Product Development
 
 ---
 
-# 🛠 Tech Stack
+# 🚀 Featured Projects
 
-## Frontend
+### 🎓 LearnAIOnDemand
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind,vite" />
-</p>
+An AI-powered Learning Management System designed for modern education.
 
----
+**Features**
 
-## Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,flask" />
-</p>
-
----
-
-## Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase,mysql" />
-</p>
-
----
-
-## AI & Automation
-
-- OpenAI API
-- Gemini API
-- LangChain
-- AI Agents
-- Prompt Engineering
-- Workflow Automation
-- RAG
-- n8n
-
----
-
-## Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,figma,vscode,postman,vercel,netlify" />
-</p>
-
----
-
-# 📌 Featured Projects
-
-## 🎓 LearnAIOnDemand
-
-AI-powered Learning Management System built using modern technologies.
-
-### Features
-
-- AI Learning
+- AI Learning Assistant
 - Interactive Courses
-- Exams
+- Exams & Quizzes
 - Certificates
 - Achievement System
-- Admin Dashboard
-- Analytics
-- Authentication
-- Student Dashboard
+- Analytics Dashboard
+- Admin Portal
 
 ---
 
-## 💼 HackIndia Platform
+### 💼 HackIndia
 
-Internship & Placement Management Platform.
+A complete Internship & Placement Management Platform.
 
-### Features
+**Highlights**
 
 - Internship Portal
 - Offer Letters
 - Certificates
 - Letter of Recommendation
-- HR Dashboard
 - Student Dashboard
-- AI Features
-- Admin Panel
+- HR Dashboard
 
 ---
 
-## 🤖 AI Agent Projects
+### 🏥 Healthcare LMS
 
-Collection of intelligent AI systems.
+A modern learning platform for healthcare organizations featuring scalable architecture and user-friendly design.
 
-Projects include:
+---
 
-- AI Assistants
-- Workflow Automation
-- Multi-Agent Systems
+### 🤖 CareerMuse AI
+
+AI-powered career guidance platform with personalized recommendations and intelligent insights.
+
+---
+
+# 💻 Tech Stack
+
+### Frontend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind,vite"/>
+
+</p>
+
+### Backend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,flask"/>
+
+</p>
+
+### Database
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase,mysql"/>
+
+</p>
+
+### Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,figma,vscode,postman"/>
+
+</p>
+
+### AI & Automation
+
+- OpenAI
+- Google Gemini
+- LangChain
+- AI Agents
 - Prompt Engineering
-- LLM Integrations
+- RAG
+- n8n
 
 ---
 
-## 🏥 Healthcare LMS
-
-Learning Management System developed for healthcare education.
-
-Features include
-
-- Student Management
-- Courses
-- Exams
-- Progress Tracking
-- Certification
-
----
-
-# 📈 GitHub Analytics
+# 📊 GitHub Analytics
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Prince8v4&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Prince8v4&show_icons=true&theme=github_dark&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prince8v4&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prince8v4&layout=compact&theme=github_dark&hide_border=true"/>
 
 </p>
 
----
-
-# 🔥 GitHub Streak
-
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=Prince8v4&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=Prince8v4&theme=github-dark&hide_border=true"/>
 
 </p>
 
----
-
-# 🏆 GitHub Trophies
-
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Prince8v4&theme=tokyonight&no-frame=true&margin-w=10&margin-h=10"/>
-
-</p>
-
----
-
-# 📊 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Prince8v4&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Prince8v4&theme=github-dark&hide_border=true"/>
 
 </p>
 
@@ -220,79 +154,42 @@ Features include
 # 🌱 Currently Learning
 
 - AI Agent Architecture
-- System Design
-- Scalable Backend Development
-- Cloud Computing
+- Advanced System Design
+- Cloud Infrastructure
 - Kubernetes
-- Advanced Prompt Engineering
-- LLM Optimization
+- High-Performance Backend Systems
 
 ---
 
-# 🎯 2026 Goals
+# 🤝 Open to Collaborate
 
-- 🚀 Contribute to Open Source
-- 🌟 Build Production AI Products
-- 📚 Master System Design
-- 💼 Build Enterprise SaaS
-- 🤖 Develop Advanced AI Agents
-- ☁ Learn Cloud Infrastructure
+I'm interested in collaborating on:
 
----
-
-# 💼 Experience
-
-### Full Stack Developer
-
-Developing scalable applications using React, Next.js, TypeScript, Node.js, Python, Firebase, and AI technologies.
-
-### AI Engineer
-
-Building intelligent AI applications using OpenAI, Gemini, LangChain, and modern LLM workflows.
-
-### UI/UX Designer
-
-Designing premium user experiences inspired by modern SaaS products.
+- AI Applications
+- Full Stack Web Development
+- SaaS Platforms
+- Developer Tools
+- Open Source Projects
+- Education Technology
 
 ---
 
-# 💡 Interests
+# 📫 Contact
 
-- Artificial Intelligence
-- Web Development
-- SaaS
-- Open Source
-- UI/UX
-- Automation
-- Productivity
-- Startups
+📧 **Email**
 
----
+kumarguptaprince93@gmail.com
 
-# 🤝 Let's Connect
+💼 **LinkedIn**
 
-<p align="left">
-
-<a href="https://linkedin.com/in/your-profile">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="https://your-portfolio.com">
-<img src="https://skillicons.dev/icons?i=devto"/>
-</a>
-
-<a href="mailto:your@email.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
-</p>
+https://www.linkedin.com/in/prince-kumar-330124341/
 
 ---
 
 <div align="center">
 
-### ⭐ If you like my work, consider starring my repositories!
+### ⭐ Thanks for visiting my profile!
 
-*"Code is not just about solving problems—it's about creating experiences that make an impact."*
+*"Building software that creates real-world impact."*
 
 </div>
