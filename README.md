@@ -48,11 +48,11 @@ A home-cook booking platform built with React, Spring Boot, and MySQL.
 
 ## GitHub Activity
 
-[![GitHub stats for Prince8v4 on December 1, 2026. 19 original public repositories, 5 stars, and 57 contributions across 12 active days over the past year.](assets/github-stats.png)](https://github.com/Prince8v4?tab=repositories)
+[![GitHub stats showing public repository, star, contribution, and active-day totals](assets/github-stats.svg)](https://github.com/Prince8v4?tab=repositories)
 
-[![Daily contribution heatmap from November 30, 2025 to December 1, 2026. Brighter cyan indicates more contributions.](assets/contribution-activity.png)](https://github.com/Prince8v4?tab=overview#contribution-activity)
+[![Daily contribution heatmap for the past year. Brighter cyan indicates more contributions.](assets/contribution-activity.svg)](https://github.com/Prince8v4?tab=overview#contribution-activity)
 
-Public data snapshot from December 1, 2026. [View the live GitHub profile activity](https://github.com/Prince8v4?tab=overview#contribution-activity).
+Refreshed daily from public GitHub data. [View live profile activity](https://github.com/Prince8v4?tab=overview#contribution-activity).
 
 ## Other Projects
 
