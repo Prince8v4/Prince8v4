@@ -1,3 +1,5 @@
+![Prince Kumar Gupta | AI Agent Developer](assets/profile-banner.png)
+
 # Prince Kumar Gupta
 
 **AI Agent Developer · Full-Stack Developer**
