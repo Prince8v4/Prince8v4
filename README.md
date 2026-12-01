@@ -38,6 +38,14 @@ Currently exploring:
 
 # 🚀 Featured Projects
 
+### 🎙️ InterviewBuddy
+
+AI-powered mock interviews with personalized questions, answer feedback, and progress tracking.
+
+[GitHub repo](https://github.com/Prince8v4/InterviewBuddy) · [Live demo](https://interviewbuddy-y8uk.onrender.com/)
+
+---
+
 ### 🎓 LearnAIOnDemand
 
 An AI-powered Learning Management System designed for modern education.
