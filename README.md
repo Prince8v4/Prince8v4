@@ -30,6 +30,16 @@ A home-cook booking platform built with React, Spring Boot, and MySQL.
 
 [Source code](https://github.com/Prince8v4/rasoigo)
 
+## Tech Stack
+
+**InterviewBuddy**
+
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-1E3A8A?style=flat-square&logo=googlegemini&logoColor=white) ![Python](https://img.shields.io/badge/Python-1E3A8A?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-1E3A8A?style=flat-square&logo=flask&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-1E3A8A?style=flat-square&logo=sqlite&logoColor=white) ![Render](https://img.shields.io/badge/Render-1E3A8A?style=flat-square&logo=render&logoColor=white)
+
+**Exploring for agent development**
+
+![OpenAI](https://img.shields.io/badge/OpenAI-115E59?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-115E59?style=flat-square&logo=langchain&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-115E59?style=flat-square&logo=n8n&logoColor=white)
+
 ## What I'm exploring
 
 - **Agent architecture** · Breaking workflows into input validation, model calls, and evaluation.
