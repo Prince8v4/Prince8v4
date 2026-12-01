@@ -46,6 +46,14 @@ A home-cook booking platform built with React, Spring Boot, and MySQL.
 - **LLM evaluation** · Designing scoring rubrics and testing model-generated feedback.
 - **Workflow automation** · Exploring retrieval-augmented generation (RAG) and n8n.
 
+## GitHub Activity
+
+[![GitHub stats for Prince8v4 on December 1, 2026. 19 original public repositories, 5 stars, and 57 contributions across 12 active days over the past year.](assets/github-stats.png)](https://github.com/Prince8v4?tab=repositories)
+
+[![Daily contribution heatmap from November 30, 2025 to December 1, 2026. Brighter cyan indicates more contributions.](assets/contribution-activity.png)](https://github.com/Prince8v4?tab=overview#contribution-activity)
+
+Public data snapshot from December 1, 2026. [View the live GitHub profile activity](https://github.com/Prince8v4?tab=overview#contribution-activity).
+
 ## Other Projects
 
 - **LearnAIOnDemand** · Learning management with an AI assistant, quizzes, and certificates.
