@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 345" width="1280" height="345" role="img" aria-labelledby="title description">
 <title id="title">Contribution activity</title>
-<desc id="description">Daily public contributions from Dec 7, 2025 to Dec 11, 2026. Brighter cyan indicates more contributions.</desc>
+<desc id="description">Daily public contributions from Dec 7, 2025 to Dec 12, 2026. Brighter cyan indicates more contributions.</desc>
 <rect x="1" y="1" width="1278" height="343" fill="#071322" stroke="#25445E" stroke-width="2"/>
 <rect x="38" y="34" width="4" height="39" fill="#8CECF7"/>
 <g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
 <text x="54" y="66" font-size="34" fill="#F4FAFF" font-weight="700">Contribution activity</text>
-<text x="54" y="102" font-size="21" fill="#A9C2D7" font-weight="400">Dec 7, 2025 to Dec 11, 2026</text>
+<text x="54" y="102" font-size="21" fill="#A9C2D7" font-weight="400">Dec 7, 2025 to Dec 12, 2026</text>
 <text x="46" y="184" font-size="19" fill="#A9C2D7" font-weight="400">Mon</text>
 <text x="46" y="226" font-size="19" fill="#A9C2D7" font-weight="400">Wed</text>
 <text x="46" y="268" font-size="19" fill="#A9C2D7" font-weight="400">Fri</text>
@@ -390,6 +390,7 @@
 <rect x="1191" y="207" width="17" height="17" fill="#14283B"/>
 <rect x="1191" y="228" width="17" height="17" fill="#14283B"/>
 <rect x="1191" y="249" width="17" height="17" fill="#14283B"/>
+<rect x="1191" y="270" width="17" height="17" fill="#14283B"/>
 <text x="1022" y="327" font-size="19" fill="#A9C2D7" font-weight="400">Less</text>
 <rect x="1072" y="311" width="17" height="17" fill="#14283B"/>
 <rect x="1093" y="311" width="17" height="17" fill="#1A5267"/>
